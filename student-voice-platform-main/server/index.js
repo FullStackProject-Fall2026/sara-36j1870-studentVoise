@@ -223,7 +223,7 @@ app.put("/updateReport",async(req,res)=>{
     }
 })
 
-pp.delete("/deleteReport",async(req,res)=>{
+app.delete("/deleteReport",async(req,res)=>{
     try{
         const {_id,email}=req.body;
         const user=await UserModel.findOne({email:email});
